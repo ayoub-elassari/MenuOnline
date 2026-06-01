@@ -1,0 +1,298 @@
+{
+  "restaurantName": {
+    "en": "La Maison Dorée",
+    "fr": "La Maison Dorée",
+    "ar": "الدار الذهبية"
+  },
+  "restaurantTagline": {
+    "en": "Fine Dining Experience",
+    "fr": "Expérience Gastronomique",
+    "ar": "تجربة طعام راقية"
+  },
+  "currency": "MAD",
+  "categories": [
+    {
+      "id": "starters",
+      "name": { "en": "Starters", "fr": "Entrées", "ar": "المقبلات" },
+      "icon": "🥗"
+    },
+    {
+      "id": "main",
+      "name": { "en": "Main Course", "fr": "Plats Principaux", "ar": "الأطباق الرئيسية" },
+      "icon": "🍽️"
+    },
+    {
+      "id": "grills",
+      "name": { "en": "Grills", "fr": "Grillades", "ar": "المشويات" },
+      "icon": "🔥"
+    },
+    {
+      "id": "drinks",
+      "name": { "en": "Drinks", "fr": "Boissons", "ar": "المشروبات" },
+      "icon": "🥤"
+    },
+    {
+      "id": "desserts",
+      "name": { "en": "Desserts", "fr": "Desserts", "ar": "الحلويات" },
+      "icon": "🍰"
+    }
+  ],
+  "menu": [
+    {
+      "id": 1,
+      "category": "starters",
+      "name": {
+        "en": "Caesar Salad",
+        "fr": "Salade César",
+        "ar": "سلطة سيزر"
+      },
+      "price": 45,
+      "description": {
+        "en": "Crisp romaine, parmesan, croutons, house-made dressing",
+        "fr": "Romaine croquante, parmesan, croûtons, vinaigrette maison",
+        "ar": "خس روماني مقرمش، بارميزان، خبز محمص، صلصة منزلية"
+      },
+      "popular": true
+    },
+    {
+      "id": 2,
+      "category": "starters",
+      "name": {
+        "en": "Moroccan Harira",
+        "fr": "Harira Marocaine",
+        "ar": "حريرة مغربية"
+      },
+      "price": 35,
+      "description": {
+        "en": "Traditional tomato lentil soup with herbs and spices",
+        "fr": "Soupe traditionnelle aux lentilles et tomates avec épices",
+        "ar": "شوربة العدس والطماطم التقليدية بالأعشاب والتوابل"
+      },
+      "popular": false
+    },
+    {
+      "id": 3,
+      "category": "starters",
+      "name": {
+        "en": "Bruschetta Trio",
+        "fr": "Trio de Bruschetta",
+        "ar": "تريو بروسكيتا"
+      },
+      "price": 55,
+      "description": {
+        "en": "Tomato basil, mushroom truffle, and goat cheese honey",
+        "fr": "Tomate basilic, champignon truffe, et chèvre miel",
+        "ar": "طماطم وريحان، فطر بالكمأة، وجبن ماعز بالعسل"
+      },
+      "popular": false
+    },
+    {
+      "id": 4,
+      "category": "main",
+      "name": {
+        "en": "Lamb Tagine",
+        "fr": "Tajine d'Agneau",
+        "ar": "طاجين لحم الغنم"
+      },
+      "price": 95,
+      "description": {
+        "en": "Slow-cooked lamb with prunes, almonds, and aromatic spices",
+        "fr": "Agneau mijoté aux pruneaux, amandes et épices aromatiques",
+        "ar": "لحم غنم مطهو ببطء مع البرقوق واللوز والتوابل العطرية"
+      },
+      "popular": true
+    },
+    {
+      "id": 5,
+      "category": "main",
+      "name": {
+        "en": "Grilled Sea Bass",
+        "fr": "Bar Grillé",
+        "ar": "قاروص مشوي"
+      },
+      "price": 120,
+      "description": {
+        "en": "Fresh sea bass with lemon butter, seasonal vegetables",
+        "fr": "Bar frais au beurre citronné, légumes de saison",
+        "ar": "قاروص طازج بزبدة الليمون، خضروات موسمية"
+      },
+      "popular": true
+    },
+    {
+      "id": 6,
+      "category": "main",
+      "name": {
+        "en": "Chicken Pastilla",
+        "fr": "Pastilla au Poulet",
+        "ar": "بسطيلة الدجاج"
+      },
+      "price": 85,
+      "description": {
+        "en": "Traditional filo pastry with chicken, almonds, and cinnamon",
+        "fr": "Feuille de brick traditionnelle au poulet, amandes et cannelle",
+        "ar": "عجينة فيلو تقليدية بالدجاج واللوز والقرفة"
+      },
+      "popular": false
+    },
+    {
+      "id": 7,
+      "category": "main",
+      "name": {
+        "en": "Vegetable Couscous",
+        "fr": "Couscous aux Légumes",
+        "ar": "كسكس بالخضروات"
+      },
+      "price": 70,
+      "description": {
+        "en": "Steamed semolina with seven vegetables and savory broth",
+        "fr": "Semoule à la vapeur avec sept légumes et bouillon savoureux",
+        "ar": "سميد مطهو بالبخار مع سبع خضروات ومرق لذيذ"
+      },
+      "popular": false
+    },
+    {
+      "id": 8,
+      "category": "grills",
+      "name": {
+        "en": "Mixed Grill Platter",
+        "fr": "Assiette de Grillades Mixtes",
+        "ar": "طبق مشاوي مشكلة"
+      },
+      "price": 140,
+      "description": {
+        "en": "Lamb chops, chicken skewers, kofta, with grilled vegetables",
+        "fr": "Côtelettes d'agneau, brochettes de poulet, kofta, légumes grillés",
+        "ar": "ريش غنم، أسياخ دجاج، كفتة، مع خضروات مشوية"
+      },
+      "popular": true
+    },
+    {
+      "id": 9,
+      "category": "grills",
+      "name": {
+        "en": "Ribeye Steak",
+        "fr": "Entrecôte",
+        "ar": "ستيك ريب آي"
+      },
+      "price": 160,
+      "description": {
+        "en": "300g prime cut, herb butter, truffle fries",
+        "fr": "300g pièce de choix, beurre aux herbes, frites à la truffe",
+        "ar": "300 غرام قطعة فاخرة، زبدة أعشاب، بطاطس بالكمأة"
+      },
+      "popular": false
+    },
+    {
+      "id": 10,
+      "category": "drinks",
+      "name": {
+        "en": "Moroccan Mint Tea",
+        "fr": "Thé à la Menthe Marocain",
+        "ar": "أتاي بالنعناع"
+      },
+      "price": 20,
+      "description": {
+        "en": "Traditional gunpowder green tea with fresh mint",
+        "fr": "Thé vert traditionnel à la poudre avec menthe fraîche",
+        "ar": "شاي أخضر تقليدي بالنعناع الطازج"
+      },
+      "popular": true
+    },
+    {
+      "id": 11,
+      "category": "drinks",
+      "name": {
+        "en": "Fresh Orange Juice",
+        "fr": "Jus d'Orange Frais",
+        "ar": "عصير برتقال طازج"
+      },
+      "price": 25,
+      "description": {
+        "en": "Freshly squeezed Moroccan oranges",
+        "fr": "Oranges marocaines fraîchement pressées",
+        "ar": "برتقال مغربي طازج مع عصره"
+      },
+      "popular": false
+    },
+    {
+      "id": 12,
+      "category": "drinks",
+      "name": {
+        "en": "Avocado Smoothie",
+        "fr": "Smoothie Avocat",
+        "ar": "سموذي أفوكادو"
+      },
+      "price": 35,
+      "description": {
+        "en": "Creamy avocado blended with milk and a touch of honey",
+        "fr": "Avocat crémeux mixé avec du lait et une touche de miel",
+        "ar": "أفوكادو كريمي ممزوج بالحليب ولمسة من العسل"
+      },
+      "popular": false
+    },
+    {
+      "id": 13,
+      "category": "drinks",
+      "name": {
+        "en": "Coca Cola",
+        "fr": "Coca Cola",
+        "ar": "كوكا كولا"
+      },
+      "price": 15,
+      "description": {
+        "en": "Cold soft drink",
+        "fr": "Boisson gazeuse froide",
+        "ar": "مشروب غازي بارد"
+      },
+      "popular": false
+    },
+    {
+      "id": 14,
+      "category": "desserts",
+      "name": {
+        "en": "Crème Brûlée",
+        "fr": "Crème Brûlée",
+        "ar": "كريم بروليه"
+      },
+      "price": 45,
+      "description": {
+        "en": "Classic vanilla custard with caramelized sugar top",
+        "fr": "Crème vanille classique avec dessus de sucre caramélisé",
+        "ar": "كاسترد فانيلا كلاسيكي بطبقة سكر كراميل"
+      },
+      "popular": true
+    },
+    {
+      "id": 15,
+      "category": "desserts",
+      "name": {
+        "en": "Baklava Selection",
+        "fr": "Sélection de Baklava",
+        "ar": "تشكيلة بقلاوة"
+      },
+      "price": 50,
+      "description": {
+        "en": "Assorted layers of filo, nuts, and honey syrup",
+        "fr": "Assortiment de couches de filo, noix et sirop de miel",
+        "ar": "طبقات متنوعة من الفيلو والمكسرات وشراب العسل"
+      },
+      "popular": false
+    },
+    {
+      "id": 16,
+      "category": "desserts",
+      "name": {
+        "en": "Chocolate Fondant",
+        "fr": "Fondant au Chocolat",
+        "ar": "فوندون شوكولا"
+      },
+      "price": 55,
+      "description": {
+        "en": "Warm chocolate cake with a molten center, vanilla ice cream",
+        "fr": "Gâteau au chocolat chaud au cœur fondant, glace vanille",
+        "ar": "كيكة شوكولا دافئة بقلب ذائب، آيس كريم فانيلا"
+      },
+      "popular": true
+    }
+  ]
+}
