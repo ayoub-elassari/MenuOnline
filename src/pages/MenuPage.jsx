@@ -105,11 +105,8 @@ export default function MenuPage() {
 
       <footer className="fixed bottom-0 left-0 right-0 z-40" id="menu-footer">
         <div className="bg-gradient-to-t from-stone-50 via-stone-50/95 to-transparent pt-6 pb-4">
-          <div className="max-w-lg mx-auto px-4 flex items-center justify-between">
+          <div className="max-w-lg mx-auto px-4 flex items-center justify-center">
             <p className="text-xs text-stone-400">{translate('poweredBy')}</p>
-            <Link to="/admin" id="admin-link" className="text-xs text-amber-600 hover:text-amber-700 font-medium flex items-center gap-1">
-              ⚙️ {translate('manageMenu')}
-            </Link>
           </div>
         </div>
       </footer>
